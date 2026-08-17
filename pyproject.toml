@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "governed-agentic-rag-poc"
+version = "1.0.0"
+description = "Educational PoC for bounded and traceable Agentic RAG"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["langgraph>=1.0,<2.0"]
+authors = [{name = "Shibin Antony"}]
+
+[project.scripts]
+governed-agentic-rag = "governed_agentic_rag.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["governed_agentic_rag*"]

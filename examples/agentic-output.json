@@ -1,0 +1,16 @@
+{
+  "run_id": "f8327cfe-a0a8-43e7-9081-ae16b82342c6",
+  "mode": "agentic",
+  "status": "answered",
+  "answer": "Application-level governance combines bounded autonomy, access filtering, evidence grading, citation enforcement, controlled abstention, and traceable runtime decisions [governance-001]. Trace logs are sensitive information assets [logging-risk-001]. Each execution writes a separate JSONL trace [traceability-001].",
+  "citations": [
+    "governance-001",
+    "logging-risk-001",
+    "traceability-001"
+  ],
+  "retrieval_attempts": 2,
+  "query_rewrites": 1,
+  "termination_reason": "GROUNDED_ANSWER",
+  "trace_file": "examples/traces/f8327cfe-a0a8-43e7-9081-ae16b82342c6.jsonl",
+  "final_event_hash": "8fd485ef6ef7b6bc8700b260e8e46b2ca55965748700ab282196fc17a1eac906"
+}

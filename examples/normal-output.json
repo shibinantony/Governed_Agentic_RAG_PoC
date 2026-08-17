@@ -1,0 +1,12 @@
+{
+  "run_id": "9e790fd4-a952-4092-973a-270341d2a14d",
+  "mode": "normal",
+  "status": "abstained",
+  "answer": "No context was retrieved in the single normal-RAG pass.",
+  "citations": [],
+  "retrieval_attempts": 1,
+  "query_rewrites": 0,
+  "termination_reason": "NO_CONTEXT_SINGLE_PASS",
+  "trace_file": "examples/traces/9e790fd4-a952-4092-973a-270341d2a14d.jsonl",
+  "final_event_hash": "1f17f6e5fdd4125fa979cc106af64903064df4ee7da34fcb581cdbf6eb1f8d4d"
+}
